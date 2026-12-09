@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3b102b">
+  <title>عيد ميلاد دودي ❤️</title>
+  <style>
+    :root {
+      --pink: #ff9fc3;
+      --rose: #f23b72;
+      --wine: #5b1232;
+      --cream: #fff8fb;
+      --gold: #ffd778;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: var(--cream);
+      font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+      text-align: center;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(255,112,165,.25), transparent 28%),
+        radial-gradient(circle at 85% 75%, rgba(255,189,214,.14), transparent 28%),
+        linear-gradient(145deg, #1e0b24, #55182f 58%, #250c2b);
+    }
+    .wrap { width: min(92%, 760px); margin: auto; padding: 28px 0 60px; position: relative; z-index: 1; }
+    .glass {
+      background: rgba(255,255,255,.09);
+      border: 1px solid rgba(255,207,225,.22);
+      border-radius: 28px;
+      box-shadow: 0 18px 55px rgba(0,0,0,.28), 0 0 35px rgba(255,79,145,.10);
+      backdrop-filter: blur(13px);
+    }
+    .lock { margin: 10vh auto 0; padding: 38px 24px; max-width: 620px; }
+    .gift { display: none; animation: rise .9s ease both; }
+    .eyebrow { color: #ffd2e4; letter-spacing: 1px; font-size: 14px; }
+    h1 { color: #ffe0ec; font-size: clamp(30px, 7vw, 48px); margin: 12px 0; }
+    h2 { color: #ffd0e2; margin: 0 0 14px; }
+    p { line-height: 2.05; }
+    .big-heart { font-size: 52px; animation: pulse 1.5s infinite; display: inline-block; filter: drop-shadow(0 7px 16px rgba(255,79,145,.35)); }
+    input {
+      width: min(100%, 330px); display: block; margin: 22px auto 14px;
+      padding: 15px 18px; border-radius: 16px; border: 1px solid #ff9bc3;
+      background: rgba(255,255,255,.95); color: #42152e; text-align: center;
+      font-size: 22px; outline: none; direction: ltr;
+    }
+    button {
+      border: 0; border-radius: 999px; padding: 14px 30px; color: white;
+      background: linear-gradient(110deg, #f23b72, #b83d82);
+      font-size: 17px; font-weight: bold; cursor: pointer;
+      box-shadow: 0 8px 25px rgba(255,79,145,.28);
+      transition: transform .2s ease, filter .2s ease;
+    }
+    button:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    button:focus-visible, input:focus-visible { outline: 3px solid #ffe0ec; outline-offset: 3px; }
+    #wrong { color: #ffd0df; min-height: 25px; margin-bottom: 0; }
+    .hero-card { margin: 15px 0 22px; overflow: hidden; padding: 10px; }
+    .hero-card img { width: 100%; display: block; border-radius: 20px; object-fit: cover; max-height: 620px; }
+    .panel { padding: 28px 24px; margin: 20px 0; }
+    .letter { font-size: 17px; }
+    .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .gallery figure { margin: 0; overflow: hidden; border-radius: 20px; border: 1px solid rgba(255,207,225,.22); background: rgba(255,255,255,.05); }
+    .gallery img { width: 100%; height: 100%; min-height: 320px; display: block; object-fit: cover; transition: transform .5s ease; }
+    .gallery figure:hover img { transform: scale(1.025); }
+    .wish {
+      background: linear-gradient(135deg, rgba(255,255,255,.13), rgba(255,107,159,.10));
+      border: 1px solid rgba(255,216,229,.24);
+      border-radius: 26px;
+      padding: 31px 22px;
+      margin: 20px 0;
+    }
+    .wish h2 { color: #fff2a8; font-size: clamp(24px, 6vw, 36px); }
+    .music-note { font-size: 34px; margin: 4px; }
+    audio { width: 100%; margin-top: 15px; }
+    .signature { margin-top: 36px; color: #ffd0e3; line-height: 2; }
+    .tiny { color: #ecc0d1; font-size: 12px; }
+    .floating-heart {
+      position: fixed; bottom: -40px; z-index: 0; pointer-events: none;
+      animation: floatUp linear forwards; opacity: .85;
+    }
+    @keyframes floatUp { to { transform: translateY(-115vh) rotate(360deg); opacity: 0; } }
+    @keyframes pulse { 50% { transform: scale(1.15); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 480px) {
+      .wrap { width: 91%; }
+      .lock { margin-top: 9vh; padding: 30px 17px; }
+      .panel { padding: 21px 16px; }
+      .memory-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="lock glass" id="lock">
+      <div class="big-heart">💗</div>
+      <div class="eyebrow">فيه مفاجأة صغيرة مستنياكي</div>
+      <h1>هدية عيد ميلاد دودي</h1>
+      <p>الحكاية دي معمولة مخصوص علشانك يا أجمل دودي،<br>بس لازم كلمة السر الأول 🔐❤️</p>
+      <form id="passwordForm">
+        <input id="password" type="password" inputmode="numeric" autocomplete="off"
+               placeholder="كلمة السر" aria-label="كلمة السر" maxlength="12">
+        <button type="submit">افتحي هديتك ❤️</button>
+      </form>
+      <p id="wrong" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="gift" id="gift" aria-live="polite">
+      <div style="padding-top:24px">
+        <div class="eyebrow">من نون إلى حبيبتي دودي</div>
+        <h1>كل سنة وانتي طيبة يا دودي 🎂</h1>
+        <div class="big-heart">💞</div>
+      </div>
+
+      <section class="hero-card glass">
+        <img src="sats/تهنئة عيد ميلاد فاخرة لأختي الغالية.png" alt="تهنئة عيد ميلاد لدودي">
+      </section>
+
+      <section class="panel glass letter">
+        <h2>حبيبتي دودي...</h2>
+        <p>
+          النهارده عيد ميلاد أجمل قلب عرفته، وعايزك تعرفي إن وجودك في حياتي
+          نعمة كبيرة بتخلّي أي يوم عادي يبقى ذكرى حلوة تستاهل تتفتكر.
+        </p>
+        <p>
+          أتمنى تفضلي دايمًا مبسوطة، وضحكتك ما تغيبش، وكل سنة تشوفي نجاحك قدامك،
+          وتحقيقي أحلامك، وتكون سنينك كلها راحة وفرح وراحة بال.
+        </p>
+        <p>
+          كل سنة وانتي أغلى وأقرب وأجمل بنت في الدنيا، وليكي من القلب كله دعوة.
+        </p>
+        <h2>بحبك وبحب ضحكتك يا دودي ❤️</h2>
+      </section>
+
+      <section class="wish">
+        <div class="eyebrow">دعوة من القلب ✨</div>
+        <h2>عامك الجديد أحلى وأجمل</h2>
+        <p>
+          يا رب تكون سنه مليانة فرح، وتحقيق أحلام، وناس حلوة،
+          وذكريات نكتبها سوا ونضحك عليها كل يوم.
+        </p>
+      </section>
+
+      <section class="gallery" aria-label="صور دودي">
+        <figure><img src="sats/بورتريه توأم ملكي بالقلوب والورود.png" alt="بورتريه توأم ملكي"></figure>
+        <figure><img src="sats/1000494897.jpg" alt="صورة دودي"></figure>
+      </section>
+
+      <section class="panel glass">
+        <div class="music-note">🎵</div>
+        <h2>أغنيتك المفضلة</h2>
+        <p>خلي الأغنية تكمل لحظة الهدية ❤️</p>
+        <audio id="song" controls loop preload="auto">
+          <source src="song.m4a" type="audio/mp4">
+          متصفحك لا يدعم تشغيل الصوت.
+        </audio>
+        <p class="tiny" id="audioHelp">لو الأغنية ما اشتغلتش تلقائيًا، اضغطي تشغيل من المشغل.</p>
+      </section>
+
+      <div class="signature">
+        <h1>دودي ❤️</h1>
+        <p>هدية صغيرة، لكن مكانتك كبيرة جدًا.<br>من نون إلى حبيبتي دودي</p>
+        <p>صُنع بكل الحب ❤️<br><strong>مطور الموقع: محمد</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const CORRECT_PASSWORD = "1111";
+    const form = document.getElementById("passwordForm");
+    const passwordInput = document.getElementById("password");
+    const lockScreen = document.getElementById("lock");
+    const gift = document.getElementById("gift");
+    const wrong = document.getElementById("wrong");
+    const song = document.getElementById("song");
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      if (passwordInput.value !== CORRECT_PASSWORD) {
+        wrong.textContent = "كلمة السر مش صحيحة، جربي تاني يا دودي 💗";
+        passwordInput.value = "";
+        passwordInput.focus();
+        return;
+      }
+
+      lockScreen.style.display = "none";
+      gift.style.display = "block";
+      createHearts();
+
+      try {
+        song.volume = 0.85;
+        await song.play();
+        document.getElementById("audioHelp").textContent = "استمتعي بالهدية والأغنية يا دودي 💗";
+      } catch (error) {
+        document.getElementById("audioHelp").textContent =
+          "اضغطي تشغيل من مشغل الأغنية علشان تبدأ ❤️";
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    function createHearts() {
+      setInterval(() => {
+        const heart = document.createElement("span");
+        heart.className = "floating-heart";
+        heart.textContent = ["❤️", "💗", "💕", "💖"][Math.floor(Math.random() * 4)];
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (16 + Math.random() * 19) + "px";
+        heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 10500);
+      }, 550);
+    }
+  </script>
+</body>
+</html>
